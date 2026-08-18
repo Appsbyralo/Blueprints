@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadDisplayName</key><string>Year 10-12</string>
+	<key>PayloadDescription</key><string>School Enforcer policy — Year 10-12</string>
+	<key>PayloadOrganization</key><string>Year 10-12</string>
+	<key>PayloadIdentifier</key><string>dk.appsbyralo.schoolenforcer.config.year-10-12</string>
+	<key>PayloadUUID</key><string>05CD79CB-CA75-4F65-983E-AEA3295ED283</string>
+	<key>PayloadType</key><string>Configuration</string>
+	<key>PayloadVersion</key><integer>1</integer>
+	<key>PayloadScope</key><string>System</string>
+	<key>PayloadRemovalDisallowed</key><true/>
+	<key>PayloadEnabled</key><true/>
+
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadIdentifier</key><string>dk.appsbyralo.schoolenforcer.settings.year-10-12</string>
+			<key>PayloadUUID</key><string>D64915C1-8651-48A0-9BC1-DCE5785285DE</string>
+			<key>PayloadType</key><string>com.apple.ManagedClient.preferences</string>
+			<key>PayloadVersion</key><integer>1</integer>
+			<key>PayloadDisplayName</key><string>School Enforcer agent settings</string>
+			<key>PayloadDescription</key><string>On-device enforcement settings for School Enforcer: schedule, Wi-Fi scope, app whitelist, notifications.</string>
+
+			<key>PayloadContent</key>
+			<dict>
+				<key>dk.appsbyralo.schoolenforcer</key>
+				<dict>
+					<key>Forced</key>
+					<array>
+						<dict>
+							<key>mcx_preference_settings</key>
+							<dict>
+
+								<key>agentLogLevel</key><string>minimal</string>
+
+								<key>uninstallTicketToken</key><string>C8A2AEF8-662A-4288-9818-302C89446FB2</string>
+
+								<key>schoolTimeZone</key><string>Europe/Copenhagen</string>
+								<key>weeklySchedule</key>
+								<dict>
+									<key>monday</key>
+									<dict>
+										<key>start</key><string>09:00</string>
+										<key>end</key>  <string>16:00</string>
+									</dict>
+									<key>tuesday</key>
+									<dict>
+										<key>start</key><string>08:45</string>
+										<key>end</key>  <string>15:00</string>
+									</dict>
+									<key>wednesday</key>
+									<dict>
+										<key>start</key><string>08:45</string>
+										<key>end</key>  <string>15:00</string>
+									</dict>
+									<key>thursday</key>
+									<dict>
+										<key>start</key><string>09:00</string>
+										<key>end</key>  <string>16:15</string>
+									</dict>
+									<key>friday</key>
+									<dict>
+										<key>start</key><string>08:30</string>
+										<key>end</key>  <string>14:30</string>
+									</dict>
+								</dict>
+
+								<key>enforceWifiOnly</key><true/>
+								<key>useIPRangeDetection</key><false/>
+								<key>schoolSSID</key><string>Elvis Lever</string>
+								<key>schoolSSIDs</key>
+								<array>
+									<string>Elvis Lever</string>
+								</array>
+								<key>campusProbeSSIDs</key>
+								<array>
+									<string>Elvis Lever</string>
+								</array>
+								<key>campusScanIntervalSeconds</key><integer>60</integer>
+								<key>campusSeenThreshold</key><integer>2</integer>
+								<key>campusMissingThreshold</key><integer>3</integer>
+								<key>ssidUnavailableFallback</key><string>enforceBySchedule</string>
+								<key>hysteresisGraceCycles</key><integer>3</integer>
+
+								<key>schoolWhitelist</key>
+								<array>
+									<string>com.anthropic.claudefordesktop</string>
+									<string>com.apple.Console</string>
+									<string>com.apple.Keynote</string>
+									<string>com.apple.MobileSMS</string>
+									<string>com.apple.Notes</string>
+									<string>com.apple.Numbers</string>
+									<string>com.apple.Pages</string>
+									<string>com.apple.Preview</string>
+									<string>com.apple.SFSymbols</string>
+									<string>com.apple.Safari</string>
+									<string>com.apple.Terminal</string>
+									<string>com.apple.apps.launcher</string>
+									<string>com.apple.dt.Xcode</string>
+									<string>com.apple.freeform</string>
+									<string>com.apple.garageband10</string>
+									<string>com.apple.iMovieApp</string>
+									<string>com.apple.systempreferences</string>
+									<string>com.barebones.bbedit</string>
+									<string>com.canva.affinity</string>
+									<string>com.crowdcafe.windowmagnet</string>
+									<string>com.google.Chrome</string>
+									<string>com.jamf.student</string>
+									<string>com.spotify.client</string>
+									<string>dk.atea.SchoolEnforcer-Configurator</string>
+									<string>net.whatsapp.WhatsApp</string>
+									<string>org.mozilla.firefox</string>
+								</array>
+								<key>useStickyLock</key><false/>
+
+								<key>modalAlertEnabled</key><true/>
+								<key>modalAlertTitle</key><string>Classroom Rules</string>
+								<key>modalAlertMessageTemplate</key>
+								<string>{appName} is not allowed during class right now.
+Please close it and use apps approved by your teacher.</string>
+								<key>modalAlertMaxShowsPerDay</key><integer>999</integer>
+
+								<key>bannerNotificationEnabled</key><true/>
+								<key>bannerNotificationStartAfterBlockedCount</key><integer>0</integer>
+								<key>bannerNotificationMaxShowsPerDay</key><integer>999</integer>
+								<key>notificationTitle</key><string>Classroom Rules</string>
+								<key>notificationMessageTemplate</key><string>{appName} is not allowed during class.</string>
+								<key>notificationCooldownSeconds</key><integer>0</integer>
+
+								<key>browserPolicy</key>
+								<dict>
+									<key>enabled</key><true/>
+									<key>selectedBrowsers</key>
+									<array>
+										<string>chrome</string>
+									</array>
+
+									<key>URLAllowlist</key>
+									<array>
+										<string>denfoerstelaesning.dk</string>
+										<string>dr.dk</string>
+										<string>tv2.dk</string>
+										<string>accounts.google.com</string>
+										<string>accounts.google.dk</string>
+										<string>myaccount.google.com</string>
+										<string>googleapis.com</string>
+										<string>gstatic.com</string>
+										<string>unilogin.dk</string>
+										<string>broker.unilogin.dk</string>
+										<string>et-broker.unilogin.dk</string>
+										<string>stil.dk</string>
+										<string>wizkids.dk</string>
+										<string>appwriter.dk</string>
+										<string>login.microsoftonline.com</string>
+										<string>login.live.com</string>
+										<string>login.microsoft.com</string>
+										<string>chrome-extension://*</string>
+										<string>chrome://net-export</string>
+										<string>https://netlog-viewer.appspot.com/</string>
+										<string>netlog-viewer.appspot.com</string>
+										<string>lingapps.dk</string>
+										<string>texthelp.com</string>
+										<string>https://www.bbc.co.uk/bitesize/learn</string>
+										<string>https://www.magmamath.com</string>
+										<string>skorpeskolen.dk</string>
+										<string>https://www.youtube.com/watch?v=no9xO75Bqmw</string>
+									</array>
+									<key>URLBlocklist</key>
+									<array>
+										<string>*</string>
+									</array>
+									<key>AlwaysAllowlist</key>
+									<array>
+										<string>unilogin.dk</string>
+										<string>sso-lsms.alineadigital.dk</string>
+										<string>login.microsoftonline.com</string>
+										<string>chrome-extension://*</string>
+										<string>clients2.google.com</string>
+										<string>clients4.google.com</string>
+										<string>chrome://newtab</string>
+										<string>wizkids.dk</string>
+										<string>stil.dk</string>
+										<string>appwriter.dk</string>
+										<string>auth.grammarly.com</string>
+										<string>grammarly.com</string>
+										<string>gnar.grammarly.com</string>
+										<string>f-log-extension.grammarly.io</string>
+										<string>lingapps.dk</string>
+										<string>texthelp.com</string>
+										<string>file:</string>
+										<string>chrome://newtab/</string>
+									</array>
+
+									<key>RestoreOnStartup</key><integer>4</integer>
+									<key>RestoreOnStartupURLs</key>
+									<array>
+										<string>skorpeskolen.dk</string>
+									</array>
+									<key>ManagedBookmarks</key>
+									<array>
+										<dict>
+											<key>name</key><string>School website</string>
+											<key>url</key> <string>skorpeskolen.dk</string>
+										</dict>
+									</array>
+									<key>BookmarkBarEnabled</key><true/>
+
+									<key>DisablePrivateBrowsing</key><true/>
+									<key>DisableGuestMode</key><true/>
+									<key>DisableAddPerson</key><true/>
+									<key>DisablePromotionalTabs</key><true/>
+									<key>DefaultCookiesSetting</key><integer>1</integer>
+									<key>FirefoxBlockAboutConfig</key><true/>
+
+									<key>forceInstallExtIds</key>
+									<array>
+										<string>kbfnbcaeplbcioakkpcpgfkobkghlhen</string>
+									</array>
+								</dict>
+
+								<key>chromeManagedPolicy</key>
+								<dict>
+									<key>enabled</key><true/>
+
+									<key>URLAllowlist</key>
+									<array>
+										<string>denfoerstelaesning.dk</string>
+										<string>dr.dk</string>
+										<string>tv2.dk</string>
+										<string>accounts.google.com</string>
+										<string>accounts.google.dk</string>
+										<string>myaccount.google.com</string>
+										<string>googleapis.com</string>
+										<string>gstatic.com</string>
+										<string>unilogin.dk</string>
+										<string>broker.unilogin.dk</string>
+										<string>et-broker.unilogin.dk</string>
+										<string>stil.dk</string>
+										<string>wizkids.dk</string>
+										<string>appwriter.dk</string>
+										<string>login.microsoftonline.com</string>
+										<string>login.live.com</string>
+										<string>login.microsoft.com</string>
+										<string>chrome-extension://*</string>
+										<string>https://netlog-viewer.appspot.com/</string>
+										<string>netlog-viewer.appspot.com</string>
+										<string>lingapps.dk</string>
+										<string>texthelp.com</string>
+										<string>https://www.bbc.co.uk/bitesize/learn</string>
+										<string>https://www.magmamath.com</string>
+										<string>skorpeskolen.dk</string>
+										<string>https://www.youtube.com/watch?v=no9xO75Bqmw</string>
+										<string>sso-lsms.alineadigital.dk</string>
+										<string>clients2.google.com</string>
+										<string>clients4.google.com</string>
+										<string>chrome://newtab</string>
+										<string>auth.grammarly.com</string>
+										<string>grammarly.com</string>
+										<string>gnar.grammarly.com</string>
+										<string>f-log-extension.grammarly.io</string>
+										<string>file:</string>
+										<string>chrome://newtab/</string>
+									</array>
+									<key>URLBlocklist</key>
+									<array>
+										<string>*</string>
+									</array>
+
+									<key>RestoreOnStartup</key><integer>4</integer>
+									<key>RestoreOnStartupURLs</key>
+									<array>
+										<string>skorpeskolen.dk</string>
+									</array>
+									<key>ManagedBookmarks</key>
+									<array>
+										<dict>
+											<key>name</key><string>School website</string>
+											<key>url</key> <string>skorpeskolen.dk</string>
+										</dict>
+									</array>
+									<key>BookmarkBarEnabled</key><true/>
+
+									<key>BrowserAddPersonEnabled</key><false/>
+									<key>BrowserGuestModeEnabled</key><false/>
+									<key>IncognitoModeAvailability</key><integer>1</integer>
+									<key>PromotionalTabsEnabled</key><false/>
+									<key>DefaultCookiesSetting</key><integer>1</integer>
+
+									<key>ExtensionInstallForcelist</key>
+									<array>
+										<string>kbfnbcaeplbcioakkpcpgfkobkghlhen;https://clients2.google.com/service/update2/crx</string>
+									</array>
+								</dict>
+
+							</dict>
+						</dict>
+					</array>
+				</dict>
+			</dict>
+		</dict>
+	</array>
+
+</dict>
+</plist>
