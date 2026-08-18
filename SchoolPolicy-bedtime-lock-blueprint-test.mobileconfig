@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadDisplayName</key><string>Bedtime 22-07</string>
+	<key>PayloadDescription</key><string>School Enforcer policy — Bedtime lock 22:00-07:00, all days</string>
+	<key>PayloadOrganization</key><string>Bedtime 22-07</string>
+	<key>PayloadIdentifier</key><string>dk.appsbyralo.schoolenforcer.config.bedtime-22-07</string>
+	<key>PayloadUUID</key><string>5869200E-983F-4BD8-ABDB-E10D27681299</string>
+	<key>PayloadType</key><string>Configuration</string>
+	<key>PayloadVersion</key><integer>1</integer>
+	<key>PayloadScope</key><string>System</string>
+	<key>PayloadRemovalDisallowed</key><true/>
+	<key>PayloadEnabled</key><true/>
+
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadIdentifier</key><string>dk.appsbyralo.schoolenforcer.settings.bedtime-22-07</string>
+			<key>PayloadUUID</key><string>49D6B9B3-0B0E-4949-9371-1C4501E391F4</string>
+			<key>PayloadType</key><string>com.apple.ManagedClient.preferences</string>
+			<key>PayloadVersion</key><integer>1</integer>
+			<key>PayloadDisplayName</key><string>School Enforcer agent settings</string>
+			<key>PayloadDescription</key><string>On-device enforcement settings for School Enforcer: overnight (bedtime) window, Wi-Fi scope, app whitelist, notifications.</string>
+
+			<key>PayloadContent</key>
+			<dict>
+				<key>dk.appsbyralo.schoolenforcer</key>
+				<dict>
+					<key>Forced</key>
+					<array>
+						<dict>
+							<key>mcx_preference_settings</key>
+							<dict>
+
+								<key>agentLogLevel</key><string>minimal</string>
+
+								<key>uninstallTicketToken</key><string>C8A2AEF8-662A-4288-9818-302C89446FB2</string>
+
+								<key>schoolTimeZone</key><string>Europe/Copenhagen</string>
+								<key>weeklySchedule</key>
+								<dict>
+									<key>monday</key>
+									<dict>
+										<key>start</key><string>22:00</string>
+										<key>end</key>  <string>07:00</string>
+									</dict>
+									<key>tuesday</key>
+									<dict>
+										<key>start</key><string>22:00</string>
+										<key>end</key>  <string>07:00</string>
+									</dict>
+									<key>wednesday</key>
+									<dict>
+										<key>start</key><string>22:00</string>
+										<key>end</key>  <string>07:00</string>
+									</dict>
+									<key>thursday</key>
+									<dict>
+										<key>start</key><string>22:00</string>
+										<key>end</key>  <string>07:00</string>
+									</dict>
+									<key>friday</key>
+									<dict>
+										<key>start</key><string>22:00</string>
+										<key>end</key>  <string>07:00</string>
+									</dict>
+									<key>saturday</key>
+									<dict>
+										<key>start</key><string>22:00</string>
+										<key>end</key>  <string>07:00</string>
+									</dict>
+									<key>sunday</key>
+									<dict>
+										<key>start</key><string>22:00</string>
+										<key>end</key>  <string>07:00</string>
+									</dict>
+								</dict>
+
+								<key>enforceWifiOnly</key><false/>
+								<key>useIPRangeDetection</key><false/>
+								<key>useStickyLock</key><false/>
+
+								<!-- Empty whitelist: during the window, every non-system,
+								     non-self-protected app gets hidden + terminated. This is
+								     the agent's existing "school whitelist" enforcement engine
+								     reused for an overnight window — NOT the shielding-overlay
+								     lock screen the parent app's Bedtime lock uses. See caption. -->
+								<key>schoolWhitelist</key>
+								<array>
+								</array>
+
+								<key>modalAlertEnabled</key><true/>
+								<key>modalAlertTitle</key><string>Bedtime</string>
+								<key>modalAlertMessageTemplate</key>
+								<string>{appName} is not allowed right now. It's bedtime — please close it.</string>
+								<key>modalAlertMaxShowsPerDay</key><integer>999</integer>
+
+								<key>bannerNotificationEnabled</key><true/>
+								<key>bannerNotificationStartAfterBlockedCount</key><integer>0</integer>
+								<key>bannerNotificationMaxShowsPerDay</key><integer>999</integer>
+								<key>notificationTitle</key><string>Bedtime</string>
+								<key>notificationMessageTemplate</key><string>{appName} is not allowed during bedtime hours.</string>
+								<key>notificationCooldownSeconds</key><integer>0</integer>
+
+							</dict>
+						</dict>
+					</array>
+				</dict>
+			</dict>
+		</dict>
+	</array>
+
+</dict>
+</plist>
